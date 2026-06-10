@@ -1,8 +1,10 @@
 # Crowdfunding_Dashboard-
 Crowdfunding Dashboard built to provide insights into campaign outcomes, funding progress, donor engagement, and fundraising trends through dynamic reports and visualizations.
 Overview
+
 The Crowdfunding Dashboard is a data analytics project designed to monitor and evaluate crowdfunding campaign performance. It provides key insights into fundraising activities, donor contributions, campaign success rates, and funding trends through interactive visualizations and KPI tracking.
 Objectives
+
 Track campaign performance and funding progress.
 Analyze donation patterns and donor behavior.
 Monitor fundraising goals and achievement rates.
