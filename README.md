@@ -1,2 +1,2 @@
 # Crowdfunding_Dashboard-
-IT'S MY 1ST PROJECT 
+Crowdfunding Dashboard built to provide insights into campaign outcomes, funding progress, donor engagement, and fundraising trends through dynamic reports and visualizations.
